@@ -1,5 +1,5 @@
 import { useState } from 'react'
-import { getEnquiryHref } from '../data/brand'
+import { getEnquiryHref, brand } from '../data/brand'
 
 type Plan = {
   name: string
@@ -19,6 +19,8 @@ const plans: Plan[] = [
 
 export function PricingSection() {
   const [annual, setAnnual] = useState(false)
+  const enquiryLabel = 'Ask about this plan'
+  const customisationHref = getEnquiryHref(`I would like to discuss customising ${brand.productName} for my club.`)
 
   return (
     <section id="pricing" className="pricing-section">
@@ -34,7 +36,7 @@ export function PricingSection() {
         </div>
         <div className="plan-grid">
           {plans.map((plan) => {
-            const enquiryHref = getEnquiryHref(`Ask about the ClubAuto ${plan.name} plan`)
+            const enquiryHref = getEnquiryHref(`Ask about the ${brand.productName} ${plan.name} plan`)
             return (
               <article className={`plan-card${plan.popular ? ' plan-card-popular' : ''}`} key={plan.name}>
                 {plan.popular && <p className="popular-label">Recommended</p>}
@@ -50,13 +52,16 @@ export function PricingSection() {
                 <div className="plan-divider" />
                 <p className="student-cap">{plan.students}</p>
                 <p className="plan-included">All core club management features included</p>
-                {enquiryHref && <a className={`button ${plan.popular ? 'button-primary' : 'button-outline'} plan-cta`} href={enquiryHref}>Ask about this plan <span aria-hidden="true">↗</span></a>}
+                {enquiryHref && <a className={`button ${plan.popular ? 'button-primary' : 'button-outline'} plan-cta`} href={enquiryHref}>{enquiryLabel} <span aria-hidden="true">↗</span></a>}
               </article>
             )
           })}
         </div>
         <div className="pricing-footnote">
-          <p><strong>Optional add-ons:</strong> Grading and Event Management are priced separately. Contact us for add-on pricing.</p>
+          <div>
+            <p><strong>Optional add-ons:</strong> Grading and Event Management are priced separately. Contact us for add-on pricing.</p>
+            <p><strong>Club-specific customisation:</strong> Tell us what your club needs and we can discuss the options. {customisationHref && <a className="text-link" href={customisationHref}>Ask about customisation <span aria-hidden="true">↗</span></a>}</p>
+          </div>
           <p>Save around 15% with annual billing. Prices shown are base subscription prices in GBP; optional add-ons, taxes and third-party processing fees may be additional. Annual prices are billed once per year. Exact active-student terms and other subscription details are available from our team.</p>
         </div>
       </div>

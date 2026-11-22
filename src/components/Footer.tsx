@@ -1,8 +1,7 @@
-import { brand, getConfiguredUrl, getEnquiryHref } from '../data/brand'
+import { brand, getConfiguredUrl } from '../data/brand'
 import { BrandLink } from './BrandLink'
 
 const currentYear = new Date().getFullYear()
-const enquiryHref = getEnquiryHref()
 const privacyHref = getConfiguredUrl(brand.privacyUrl)
 const termsHref = getConfiguredUrl(brand.termsUrl)
 
@@ -15,7 +14,7 @@ export function Footer() {
         <div className="footer-links">
           <a href="#features">Features</a>
           <a href="#pricing">Pricing</a>
-          {enquiryHref && <a href={enquiryHref}>Contact</a>}
+          <a href="#contact">Contact</a>
           {privacyHref && <a href={privacyHref}>Privacy</a>}
           {termsHref && <a href={termsHref}>Terms</a>}
         </div>

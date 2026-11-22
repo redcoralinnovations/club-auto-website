@@ -1,5 +1,5 @@
 import { ProductImage } from '../components/ProductImage'
-import { getEnquiryHref } from '../data/brand'
+import { getEnquiryHref, getWhatsAppHref } from '../data/brand'
 import { screenshots } from '../data/screenshots'
 
 const modules = [
@@ -10,7 +10,7 @@ const modules = [
     description: 'For martial arts clubs, manage a grading programme and member enrolment, organise groups and timeslots, and keep results and grade history with each member.',
     image: screenshots.grading,
     bullets: ['Group members and arrange seat layouts', 'Manage invitations and payment status', 'Record results, examiner notes and promotions'],
-    subject: 'Ask about the ClubAuto Grading add-on',
+    subject: 'Ask about the ${brand.productName} Grading add-on',
   },
   {
     id: 'event-management',
@@ -19,12 +19,14 @@ const modules = [
     description: 'Set up club events with ticket options, capacity and a public event page. Keep attendee details together and check tickets at the door.',
     image: screenshots.events,
     bullets: ['Create free or paid tickets and set capacity', 'Manage events, tickets and attendees', 'Check in guests with built in QR code scanner', ' Manage refunds'],
-    subject: 'Ask about the ClubAuto Event Management add-on',
+    subject: 'Ask about the ${brand.productName} Event Management add-on',
     note: 'Paid ticket handling uses Stripe. Third-party processing fees may apply.',
   },
 ]
 
 export function ModulesSection() {
+  const enquiryLabel = getWhatsAppHref() ? 'Ask about this add-on on WhatsApp' : 'Ask about this add-on'
+
   return (
     <section id="modules" className="section modules-section">
       <div className="section-heading">
@@ -46,7 +48,7 @@ export function ModulesSection() {
                 </ul>
                 {module.note && <p className="module-note">{module.note}</p>}
                 <p className="addon-price">Contact us for add-on pricing</p>
-                {enquiryHref && <a className="text-link" href={enquiryHref}>Ask about this add-on <span aria-hidden="true">↗</span></a>}
+                {enquiryHref && <a className="text-link" href={enquiryHref}>{enquiryLabel} <span aria-hidden="true">↗</span></a>}
               </div>
               <ProductImage {...module.image} className="module-image" />
             </article>

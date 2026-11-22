@@ -23,9 +23,10 @@ The static production output is written to `dist/`. Deploy that directory to the
 Edit `src/data/brand.ts`:
 
 - `productName`, `companyName` and `logoSrc` control the wordmark and footer identity. Add the logo asset under `public/` and set `logoSrc` to its public URL; if it is missing, a letter mark is shown instead.
-- Set `bookingUrl` to a real `http` or `https` booking page. When it is empty, the site uses a valid `salesEmail` as a `mailto:` destination.
+- Set `whatsappNumber` to the business number in international format using digits only, including the country code and excluding the leading zero. Enquiry buttons open WhatsApp with a message relevant to the selected action.
+- Set `bookingUrl` to a real `http` or `https` booking page and `salesEmail` to a valid email address. If WhatsApp is not configured, enquiry buttons fall back to the booking URL, then email. Email is also available as a secondary link in the contact section.
 - Set `privacyUrl` and `termsUrl` only after real legal pages exist. They are omitted from the footer until configured.
-- The site does not render enquiry buttons if neither a valid booking URL nor sales email is configured. The contact section explains what configuration is required.
+- The site does not render enquiry buttons if no valid WhatsApp number, booking URL or sales email is configured. The contact section explains what configuration is required.
 
 Do not put credentials, private API keys or other secrets in this client-side configuration.
 

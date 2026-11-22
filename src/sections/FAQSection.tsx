@@ -1,7 +1,9 @@
+import { brand } from '../data/brand'
+
 const questions = [
   {
-    question: 'Who is ClubAuto for?',
-    answer: 'ClubAuto is designed for independent sports clubs, martial arts schools, dojos and academies that want to manage member records, training programmes and attendance in one place.',
+    question: `Who is ${brand.productName} for?`,
+    answer: `${brand.productName} is designed for independent sports clubs, martial arts schools, dojos and academies that want to manage member records, training programmes and attendance in one place.`,
   },
   {
     question: 'How does annual billing work?',

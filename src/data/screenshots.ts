@@ -1,26 +1,32 @@
+import { brand } from './brand'
+
 export const screenshots = {
   dashboard: {
-    src: '/screenshots/dashboard.png',
-    alt: 'ClubAuto club administration dashboard',
+    src: '/screenshots/dashboard3.png',
+    alt: `${brand.productName} club administration dashboard`,
   },
   members: {
     src: '/screenshots/member.png',
-    alt: 'ClubAuto member directory',
+    alt: `${brand.productName} member directory`,
   },
   attendance: {
     src: '/screenshots/attendance.png',
-    alt: 'ClubAuto class attendance register',
+    alt: `${brand.productName} class attendance register`,
   },
   programmes: {
     src: '/screenshots/program.png',
-    alt: 'ClubAuto member programme enrollment screen',
+    alt: `${brand.productName} member programme enrollment screen`,
   },
   grading: {
     src: '/screenshots/grading.png',
-    alt: 'ClubAuto grading seat arrangement screen',
+    alt: `${brand.productName} grading seat arrangement screen`,
   },
   events: {
     src: '/screenshots/event-management.png',
-    alt: 'ClubAuto event management screen',
+    alt: `${brand.productName} event management screen`,
+  },
+  signIn: {
+    src: '/screenshots/sign-in2.png',
+    alt: `${brand.productName} member sign-in screen`,
   },
 } as const

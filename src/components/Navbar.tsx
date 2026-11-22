@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react'
-import { getEnquiryHref } from '../data/brand'
+import { getEnquiryHref, getWhatsAppHref } from '../data/brand'
 import { BrandLink } from './BrandLink'
 
 const navItems = [
@@ -11,7 +11,8 @@ const navItems = [
 
 export function Navbar() {
   const [open, setOpen] = useState(false)
-  const enquiryHref = getEnquiryHref('Book a ClubAuto demo')
+  const enquiryHref = getEnquiryHref('Hello, I would like to know more about ClubAuto.')
+  const enquiryLabel = getWhatsAppHref() ? 'Chat on WhatsApp' : 'Book a demo'
 
   useEffect(() => {
     const closeOnEscape = (event: KeyboardEvent) => {
@@ -31,7 +32,7 @@ export function Navbar() {
         </nav>
 
         <div className="nav-actions">
-          {enquiryHref && <a className="button button-primary nav-cta" href={enquiryHref}>Book a demo <span aria-hidden="true">↗</span></a>}
+          {enquiryHref && <a className="button button-primary nav-cta" href={enquiryHref}>{enquiryLabel} <span aria-hidden="true">↗</span></a>}
           <button
             type="button"
             className="menu-toggle"
@@ -50,7 +51,7 @@ export function Navbar() {
           {navItems.map((item) => (
             <a key={item.href} href={item.href} onClick={() => setOpen(false)}>{item.label}</a>
           ))}
-          {enquiryHref && <a className="button button-primary" href={enquiryHref}>Book a demo <span aria-hidden="true">↗</span></a>}
+          {enquiryHref && <a className="button button-primary" href={enquiryHref}>{enquiryLabel} <span aria-hidden="true">↗</span></a>}
         </nav>
       )}
     </header>

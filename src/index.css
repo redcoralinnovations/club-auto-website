@@ -2,18 +2,18 @@
 
 :root {
   font-family: "Avenir Next", Avenir, "Segoe UI", sans-serif;
-  color: #20332c;
+  color: #202d33;
   background: #fbfcf9;
   font-synthesis: none;
   text-rendering: optimizeLegibility;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
   --paper: #fbfcf9;
-  --ink: #20332c;
-  --muted: #64736c;
-  --green: #2f5848;
-  --green-dark: #1d3d32;
-  --green-pale: #edf2eb;
+  --ink: #203033;
+  --muted: #646c73;
+  --brand: rgb(52, 90, 97);
+  --brand-dark: rgb(36, 71, 80);
+  --brand-pale: #edf2eb;
   --coral: #aa4b34;
   --line: #e2e8e0;
   --serif: "Iowan Old Style", "Palatino Linotype", "Book Antiqua", Georgia, serif;
@@ -58,7 +58,7 @@ summary:focus-visible {
   left: 8px;
   padding: 10px 14px;
   transform: translateY(-150%);
-  background: var(--green-dark);
+  background: var(--brand-dark);
   color: white;
   border-radius: 6px;
 }
@@ -107,7 +107,7 @@ summary:focus-visible {
   height: 34px;
   place-items: center;
   border-radius: 50%;
-  /* background: var(--green); */
+  /* background: var(--brand); */
   color: white;
   font-family: var(--serif);
   font-size: 21px;
@@ -145,7 +145,7 @@ summary:focus-visible {
 
 .desktop-nav a:hover,
 .footer-links a:hover {
-  color: var(--green-dark);
+  color: var(--brand-dark);
 }
 
 .nav-actions {
@@ -171,12 +171,12 @@ summary:focus-visible {
 }
 
 .button-primary {
-  background: var(--green);
+  background: var(--brand);
   color: white;
 }
 
 .button-primary:hover {
-  background: var(--green-dark);
+  background: var(--brand-dark);
 }
 
 .button-outline {
@@ -186,13 +186,13 @@ summary:focus-visible {
 }
 
 .button-outline:hover {
-  border-color: var(--green);
+  border-color: var(--brand);
   background: white;
 }
 
 .button-light {
   background: #fbfcf9;
-  color: var(--green-dark);
+  color: var(--brand-dark);
 }
 
 .button-light:hover {
@@ -264,7 +264,7 @@ summary:focus-visible {
   display: inline-flex;
   align-items: center;
   gap: 9px;
-  color: var(--green);
+  color: var(--brand);
 }
 
 .eyebrow-dot,
@@ -276,7 +276,7 @@ summary:focus-visible {
 }
 
 .brand-highlight {
-  color: var(--green);
+  color: var(--brand);
   font-weight: 700;
 }
 
@@ -298,7 +298,7 @@ p {
 }
 
 .hero h1 em {
-  color: var(--green);
+  color: var(--brand);
   font-weight: 500;
 }
 
@@ -377,7 +377,7 @@ p {
   height: 40px;
   place-items: center;
   border-radius: 12px;
-  background: var(--green);
+  background: var(--brand);
   color: white;
   font-family: var(--serif);
 }
@@ -572,7 +572,7 @@ p {
   align-items: center;
   gap: 8px;
   margin-bottom: 16px;
-  color: var(--green);
+  color: var(--brand);
   font-size: 10px;
   font-weight: 750;
   letter-spacing: 0.13em;
@@ -602,7 +602,7 @@ p {
 }
 
 .check-list li span {
-  color: var(--green);
+  color: var(--brand);
   font-weight: 800;
 }
 
@@ -613,19 +613,13 @@ p {
   line-height: 1.6;
 }
 
-.addon-price {
-  margin: 23px 0 9px;
-  color: var(--green-dark);
-  font-size: 13px;
-  font-weight: 750;
-}
-
 .text-link {
+  margin: 23px 0 9px;
   display: inline-flex;
   align-items: center;
   gap: 8px;
-  color: var(--green);
-  font-size: 12px;
+  color: var(--brand);
+  font-size: 14px;
   font-weight: 750;
 }
 
@@ -681,7 +675,7 @@ p {
 
 .billing-control button span {
   margin-left: 4px;
-  color: var(--green);
+  color: var(--brand);
   font-size: 10px;
 }
 
@@ -703,7 +697,7 @@ p {
 }
 
 .plan-card-popular {
-  border: 1px solid var(--green);
+  border: 1px solid var(--brand);
 }
 
 .popular-label {
@@ -713,7 +707,7 @@ p {
   margin: 0;
   padding: 7px 10px;
   border-radius: 3px;
-  background: var(--green);
+  background: var(--brand);
   color: white;
   font-size: 9px;
   font-weight: 750;
@@ -860,7 +854,7 @@ p {
   left: 3px;
   width: 11px;
   height: 1px;
-  background: var(--green);
+  background: var(--brand);
   content: "";
 }
 
@@ -885,7 +879,7 @@ p {
   position: relative;
   overflow: hidden;
   padding: clamp(76px, 9vw, 115px) 28px;
-  background: var(--green-dark);
+  background: var(--brand-dark);
   color: white;
   text-align: center;
 }
@@ -898,7 +892,7 @@ p {
 }
 
 .contact-content .eyebrow {
-  color: #c7d7c7;
+  color: var(--brand-pale);
 }
 
 .contact-content h2 {
@@ -908,14 +902,14 @@ p {
 .contact-content > p:not(.eyebrow, .contact-detail, .contact-not-configured) {
   max-width: 470px;
   margin: 17px auto 26px;
-  color: #d3ded5;
+  color: #d3dade;
   font-size: 14px;
   line-height: 1.7;
 }
 
 .contact-detail {
   margin: 14px 0 0;
-  color: #c7d7c7;
+  color: var(--brand-pale);
   font-size: 11px;
 }
 

@@ -1,0 +1,116 @@
+# ClubAuto Product Website: Implementation Brief
+
+## Task
+
+Build a standalone public product website in the **separate website repository**, not inside the club application. The goal is to attract independent sports club, martial arts school, dojo, and academy owners and convert interested visitors into demo or sales enquiries.
+
+Use **ClubAuto** as the provisional product name: that name appears in the current app, but keep the brand name, logo, contact details, links, screenshots, and pricing in easily editable configuration because the owner may change them. The website is a marketing site, not an admin dashboard. Do not modify the club application, its database, or its deployment pipeline.
+
+This document is self-contained: the implementation repository may not contain the application source. Inspect that repository's existing stack and instructions first; reuse them. If it is empty, choose a simple, maintainable stack suitable for a responsive, SEO-friendly static marketing site.
+
+## Visual Direction
+
+Use https://firstpromoter.com/ as inspiration for the **presentation approach**: clear hierarchy, concise benefit-led copy, generous breathing room, prominent calls to action, product screenshots, scannable feature sections, simple pricing, and a polished SaaS feel. Review the reference in a browser before implementing if possible; its text content alone does not establish exact colors or layout. Create an original design, copy, and assets; do not copy its branding, illustrations, screenshots, text, or source code.
+
+Aim for minimal, confident, and contemporary. The primary audience is a busy club owner, so show the product and practical outcomes instead of abstract illustrations or hype. Use an intentional light palette, accessible contrast, a distinctive readable type pairing, restrained accents, and subtle motion. Keep navigation consistent and the content easy to scan. Use a responsive layout and avoid oversized headings that crowd smaller screens.
+
+The first viewport should clearly identify **ClubAuto** as club management software, include the primary sales action, and show a recognizable product screenshot area. Use a full-width hero composition with content over an unobscured, legible product-image background; do not create a split hero with the headline or screenshot inside a decorative card. Keep a hint of the next section visible at desktop and mobile sizes. Later feature sections can use alternating text-and-screenshot layouts in full-width, unframed bands.
+
+## Site Structure and Copy Direction
+
+Create a focused landing page with sections linked from the navigation. A separate pricing route is optional if it improves the destination repository's structure; the pricing section must be reachable directly. Use original copy. Suggested structure:
+
+1. **Header:** configurable logo/name, Features, Add-ons, Pricing, FAQ, and a prominent **Book a demo** or **Contact us** action. Include a mobile menu and, only if configured, a log-in link to the real app.
+2. **Hero:** product name or literal category as the main heading, e.g. "ClubAuto: sports club management software". Supporting text: "Bring members, attendance and club programmes together in one place." Primary action: **Book a demo**. Secondary action: **See pricing**. Use the dashboard screenshot placeholder.
+3. **Core product:** short benefit-led sections for member records and registration, attendance, and programme management. Pair each with a relevant product screenshot placeholder. Explain the day-to-day value without claiming unsupported automations.
+4. **How it works:** a concise sequence such as "Add your club details", "Bring your members together", and "Manage sessions and attendance". Do not promise import, self-service setup speed, or onboarding services until confirmed.
+5. **Optional add-ons:** clearly separated from the included core product. Explain Grading and Event Management with the details below, screenshots, and enquiry actions. Make clear they are optional and their prices are additional.
+6. **Pricing:** the three plans below, a functional monthly/annual billing toggle, and clearly labeled add-on information.
+7. **FAQ:** concise, honest answers on who it is for, student limits, annual billing, and optional modules. Use accessible disclosure controls. Where terms are not confirmed, answer "Contact us for details" rather than inventing a policy.
+8. **Final CTA and footer:** invite visitors to book a demo or enquire; show configured business contact and legal links only when real destinations exist. Do not publish fake testimonials, customer logos, metrics, review scores, or guarantees.
+
+## Product Capabilities to Describe
+
+The source application currently contains the following workflows. Describe them in plain language and avoid expanding these into unverified promises:
+
+**Core club management**
+
+- Member records, contact and guardian details, membership status, registration and approvals, profile update requests, and insurance information.
+- Member profiles and family accounts; member-facing views exist.
+- Training/programme setup, schedules, member enrollment, and roster management.
+- Attendance registers with present/absent/excused status and attendance history.
+- Club reporting and selected email notifications; actual availability, limits, and onboarding should be confirmed before promising them commercially.
+
+**Grading add-on**
+
+- Create/manage a grading programme and enroll members, including selection by grade.
+- Organise members into groups and timeslots, create seat layouts, manage invitations and payment status, record results and examiner notes, and promote or revert grades.
+- Grading results/history can appear in the member profile. Present this as a useful workflow for martial arts clubs, not a feature every sports club needs. Confirm the final creation/enrollment flow against the deployed version before using screenshots or making release-specific claims.
+
+**Event Management add-on**
+
+- The optional ticketing module supports event setup, free and paid tickets, capacity, public event pages, attendee/ticket management, QR-based check-in, and refunds. Paid ticket handling uses Stripe in the app; do not imply card-processing fees are included or that all payment providers are supported.
+- Distinguish this optional event ticketing/check-in module from the core programme and training scheduling functionality. Do not imply all club membership fees are collected through this feature.
+
+**Claims to avoid until verified:** no claims of independently certified GDPR compliance, guaranteed security, guaranteed uptime, unlimited locations/users, custom branding, integrations beyond those actually confirmed, automated recurring membership billing, mobile apps, migration services, or multi-tenant self-service. The existing code includes a future multi-tenancy stub, which is not evidence that self-service multi-club provisioning is ready.
+
+## Pricing
+
+Display the following base subscription prices in GBP exactly. All plans describe a single club/site as the intended audience; whether multiple sites are supported is a sales question, not an included entitlement. Do not invent plan-specific feature restrictions beyond the student caps; present core functionality as included and the modules as optional add-ons.
+
+| Plan | Active students | Monthly billing | Annual billing | Audience |
+| --- | --- | --- | --- | --- |
+| Starter | Up to 50 | £29/month | £24/month equivalent, £288 billed annually | Part-time and new clubs |
+| Club | 51-150 | £59/month | £49/month equivalent, £588 billed annually | Established single-site clubs; mark **Most popular** as a recommended plan, not an unverified sales statistic |
+| Academy | 151 or more, unlimited students | £89/month | £75/month equivalent, £900 billed annually | Busy single-site academies |
+
+The £89 ceiling is for the **base plan only**; optional add-ons, taxes, and third-party processing fees may be additional. The annual prices represent savings of approximately 17.2%, 16.9%, and 15.7% relative to 12 monthly payments, respectively. If displaying one shared savings statement, say **"Save around 15% with annual billing"**; do not claim an exact 15% discount. The billing toggle must change the displayed per-month price and the annual total, and must visibly state that annual prices are billed once per year.
+
+The definition of an "active student", how often the count is measured, what happens when the cap is exceeded, downgrade rules, VAT status, refunds, and contract/renewal terms are **not established**. Do not invent or enforce those policies on the site. Include an FAQ that asks visitors to contact the team for exact terms until the owner confirms them. Do not say VAT is included or excluded without approval.
+
+## Add-on Sales Approach
+
+Sell **Grading** and **Event Management** as optional modules that can be added to any base plan. Use a compact comparison beneath the pricing tiers: module name, who it is for, three verified capabilities, and **Ask about this add-on**. Make the pricing relationship clear: base subscription + selected add-on(s) + any applicable taxes and third-party fees.
+
+Suggested commercial starting point for the owner to approve, **not an approved public offer**:
+
+| Optional module | Proposed monthly add-on |
+| --- | --- |
+| Grading | £15/month |
+| Event Management | £19/month |
+| Both together | £29/month bundle |
+
+These are recommendations, not observed product prices. Until the owner approves them, show **"Contact us for add-on pricing"** instead of publishing these figures or implying the bundle exists. Keep proposed values in an easily editable non-public configuration or documented owner note. Once approved, display whether add-ons follow monthly/annual billing, any discounts, and applicable payment-processing costs only as separately confirmed; do not infer annual add-on rates. A pricing selector may demonstrate a total **only after all applicable base and add-on terms are approved**; it must not masquerade as a real checkout.
+
+## Screenshot Placeholders
+
+The owner will supply real application screenshots later. Provide clearly documented, replaceable asset slots with descriptive alt text and stable aspect ratios:
+
+- Hero/dashboard: overview of the club administration interface.
+- Member management: member directory or profile.
+- Attendance: class register with member statuses.
+- Grading: arrangement, results, or promotions.
+- Event Management: event setup, ticket overview, or check-in.
+
+Use neutral, explicitly labeled placeholders or the site's own generic visual treatment until files are supplied; do not use FirstPromoter images, stock imagery as product evidence, or fabricated screenshots presented as real. Make replacing them as simple as dropping files into a documented assets directory and updating a small configuration. No broken image icons, empty boxes that collapse layout, exposed file paths, or inaccessible placeholder text. Avoid real member names, personal data, and club-specific branding in screenshots unless authorized.
+
+## Interaction, Content, and Delivery
+
+- Every CTA must have a real configured destination. Use a configured booking URL if provided, otherwise a configured sales email using `mailto:`; if neither exists, provide a clearly documented configuration requirement and do not render a fake working enquiry or checkout. No hardcoded example contact details presented as real.
+- The billing toggle, mobile navigation, FAQ disclosures, anchor navigation, and any add-on enquiry actions must work with keyboard, touch, and screen readers. Provide visible focus states, semantic landmarks, proper heading hierarchy, accessible labels, reduced-motion support, and sufficient contrast.
+- Keep copy truthful and concise; no invented customer counts, testimonials, trust badges, guarantees, pricing details, or legal documents. Use a consistent spelling of product and plans.
+- Make the site responsive at narrow mobile, tablet, laptop, and wide desktop widths. Images must maintain stable dimensions and never overlap text. Do not require screenshots to be present for a successful build.
+- Set a useful page title, description, canonical URL only when the production domain is configured, and social-sharing metadata using real configurable assets. Do not use analytics or marketing cookies by default. If they are later introduced, implement appropriate consent and privacy disclosures.
+- Document local setup, editing brand/contact/CTA details, replacing each screenshot, updating prices and add-on approval status, and deploying to the chosen host. Do not put secrets in client-side configuration or source control. Use standard URL/mail validation where configuration is consumed.
+
+## Acceptance and Verification
+
+- A visitor can understand the product, see the three correct GBP plans and annual totals, distinguish included features from optional modules, and initiate a genuine sales enquiry when contact details are configured.
+- Monthly/annual selection changes all three prices consistently; annual totals and the base-only Academy ceiling are explicit. No unapproved add-on price, tax, trial, or checkout promise appears publicly.
+- Screenshot placeholders render without broken assets, are easy to replace, and never imply fictitious product evidence.
+- Verify loading and interaction at desktop and mobile sizes, including keyboard navigation, FAQ, billing toggle, CTA destinations, and missing-configuration behavior. Capture browser screenshots and check for overflow and overlapping content.
+- Run the repository's build, lint/type checks, and relevant automated tests. Report any unavailable checks and unresolved owner decisions rather than claiming they are complete.
+
+## Owner Decisions Before Launch
+
+Confirm the final product name/logo, production domain, booking link or sales email, real screenshots, add-on pricing and annual treatment, definition and enforcement of active student limits, VAT/processing fees, support/onboarding terms, and real privacy/terms URLs. Do not delay implementing the site structure and configurable placeholders while awaiting these decisions.

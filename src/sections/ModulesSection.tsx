@@ -7,7 +7,7 @@ const modules = [
     id: 'grading',
     label: 'Optional add-on',
     title: 'Grading, organised from sign-up to promotion.',
-    description: 'For martial arts clubs, manage a grading programme and member enrolment, organise groups and timeslots, and keep results and grade history with each member.',
+    description: 'For martial arts clubs, manage a grading programme from start to finish. Organise groups and timeslots and track results and grade history for every member.',
     image: screenshots.grading,
     bullets: ['Group members and arrange seat layouts', 'Manage invitations and payment status', 'Record results, examiner notes and promotions'],
     subject: 'Ask about the ${brand.productName} Grading add-on',
@@ -18,14 +18,14 @@ const modules = [
     title: 'Event Management for the days that bring everyone together.',
     description: 'Set up club events with ticket options, capacity and a public event page. Keep attendee details together and check tickets at the door.',
     image: screenshots.events,
-    bullets: ['Create free or paid tickets and set capacity', 'Manage events, tickets and attendees', 'Check in guests with built in QR code scanner', ' Manage refunds'],
+    bullets: ['Create and manage events including payments and refunds', 'Manage tickets and attendees', 'Check in guests with built in QR code scanner'],
     subject: 'Ask about the ${brand.productName} Event Management add-on',
     note: 'Paid ticket handling uses Stripe. Third-party processing fees may apply.',
   },
 ]
 
 export function ModulesSection() {
-  const enquiryLabel = getWhatsAppHref() ? 'Ask about this add-on on WhatsApp' : 'Ask about this add-on'
+  const enquiryLabel = getWhatsAppHref() ? 'Ask about this add-on' : 'Ask about this add-on'
 
   return (
     <section id="modules" className="section modules-section">
@@ -47,7 +47,6 @@ export function ModulesSection() {
                   {module.bullets.map((bullet) => <li key={bullet}><span aria-hidden="true">✓</span>{bullet}</li>)}
                 </ul>
                 {module.note && <p className="module-note">{module.note}</p>}
-                <p className="addon-price">Contact us for add-on pricing</p>
                 {enquiryHref && <a className="text-link" href={enquiryHref}>{enquiryLabel} <span aria-hidden="true">↗</span></a>}
               </div>
               <ProductImage {...module.image} className="module-image" />

@@ -12,7 +12,7 @@ const features = [
   },
   {
     number: '02',
-    title: 'Track members attendance and progress',
+    title: 'Efficient progress tracking',
     description: 'Mark attendance, Send instant notification on missed classes. Revisit attendance history when you need a clearer picture of participation over time.',
     image: screenshots.attendance,
     tag: 'Attendance',
@@ -20,14 +20,14 @@ const features = [
   {
     number: '03',
     title: 'Keep programmes moving',
-    description: 'Set up training programmes and schedules, enrol members and manage class rosters from one straightforward workflow.',
+    description: 'Set up training programmes and schedules, enrol members and manage class rosters from one straightforward workflow. Create courses, advanced training sessions, and special workshops for members to enroll and participate.',
     image: screenshots.programmes,
     tag: 'Programmes',
   },
   {
     number: '04',
     title: 'Member logins',
-    description: 'Allow members to log in and access their profiles, view schedules, and manage their own information securely.',
+    description: 'Allow members to log in and update their details, track their progress and stay informed about club activities. They can enroll on programmes and classes directly through their account.',
     image: screenshots.signIn,
     tag: 'Member logins',
   }
@@ -39,7 +39,8 @@ export function FeaturesSection() {
       <div className="section-heading">
         <p className="eyebrow">The day-to-day, made simpler</p>
         <h2>Customisable: Run your club, your way</h2>
-        <p>{brand.productName} brings the everyday details of running a club into view, so you can spend less time piecing them together.</p>
+        <p><span className="brand-highlight">{brand.productName}</span> was developed side-by-side with an active martial arts club. Because it was forged on the mat, the core workflow works seamlessly out of the box.</p>
+        <p> However, we know no two schools are identical. Whether you run a traditional Taekwon-Do or Karate dojo, a modern BJJ academy, or a multi-location MMA gym, we can tailor the platform to match the exact way you operate. </p>
       </div>
       <div className="feature-list">
         {features.map((feature, index) => (

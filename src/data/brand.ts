@@ -1,7 +1,7 @@
 export const brand = {
   productName: 'clubauto',
-  logoSrc: '/clubauto-logo.png',
-  companyName: 'RedCoral Innovations',
+  logoSrc: '/clubauto-logo1.png',
+  companyName: 'TKDLAB',
   companyLogoSrc: '/rci-logo.png',
   bookingUrl: '',
   whatsappNumber: '447769832282',

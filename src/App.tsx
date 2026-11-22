@@ -1,26 +1,27 @@
-import { Navbar } from './components/Navbar'
 import { Footer } from './components/Footer'
-import { CallToActionSection } from './sections/CallToActionSection'
-import { DemoSection } from './sections/DemoSection'
+import { Navbar } from './components/Navbar'
 import { FeaturesSection } from './sections/FeaturesSection'
 import { HeroSection } from './sections/HeroSection'
-import { ScreenshotsSection } from './sections/ScreenshotsSection'
+import { HowItWorksSection } from './sections/HowItWorksSection'
+import { ModulesSection } from './sections/ModulesSection'
+import { PricingSection } from './sections/PricingSection'
+import { FAQSection } from './sections/FAQSection'
+import { DemoSection } from './sections/DemoSection'
 
 function App() {
   return (
-    <div className="min-h-screen bg-black text-white">
-      <div className="pointer-events-none fixed inset-0 opacity-40 [background-image:linear-gradient(to_right,rgba(255,255,255,0.06)_1px,transparent_1px),linear-gradient(to_bottom,rgba(255,255,255,0.06)_1px,transparent_1px)] [background-size:48px_48px]" />
-
+    <div className="site-shell">
+      <a className="skip-link" href="#main">Skip to content</a>
       <Navbar />
-
-      <main>
+      <main id="main">
         <HeroSection />
-        <ScreenshotsSection />
         <FeaturesSection />
-        <CallToActionSection />
+        <HowItWorksSection />
+        <ModulesSection />
+        <PricingSection />
+        <FAQSection />
         <DemoSection />
       </main>
-
       <Footer />
     </div>
   )

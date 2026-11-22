@@ -1,34 +1,26 @@
-export type Screenshot = {
-  title: string
-  description: string
-  src: string
-}
-
-// Add your real images into: /public/screenshots/
-// Recommended filenames (examples):
-// - dashboard.png
-// - member-profile.png
-// - attendance.png
-// - member-enrollment.png
-export const screenshots: Screenshot[] = [
-  {
-    title: 'Dashboard overview',
-    description: 'A clean snapshot of what needs attention today.',
+export const screenshots = {
+  dashboard: {
     src: '/screenshots/dashboard.png',
+    alt: 'ClubAuto club administration dashboard',
   },
-  {
-    title: 'Attendance tracking',
-    description: 'Mark attendance quickly and spot patterns over time.',
+  members: {
+    src: '/screenshots/member.png',
+    alt: 'ClubAuto member directory',
+  },
+  attendance: {
     src: '/screenshots/attendance.png',
+    alt: 'ClubAuto class attendance register',
   },
-  {
-    title: 'Member profile',
-    description: 'Fast access to key details, history, and club-ready status.',
-    src: '/screenshots/member-profie.png',
+  programmes: {
+    src: '/screenshots/program.png',
+    alt: 'ClubAuto member programme enrollment screen',
   },
-  {
-    title: 'Member enrollment',
-    description: 'Enroll members into programs in a few clicks — no spreadsheets.',
-    src: '/screenshots/member-enrollment.png',
+  grading: {
+    src: '/screenshots/grading.png',
+    alt: 'ClubAuto grading seat arrangement screen',
   },
-]
+  events: {
+    src: '/screenshots/event-management.png',
+    alt: 'ClubAuto event management screen',
+  },
+} as const

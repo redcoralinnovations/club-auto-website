@@ -30,6 +30,16 @@ Edit `src/data/brand.ts`:
 
 Do not put credentials, private API keys or other secrets in this client-side configuration.
 
+## Search visibility
+
+The homepage title, description, canonical URL and application structured data are in `index.html`; `public/robots.txt` and `public/sitemap.xml` point to the production domain. Keep all three files consistent if the domain changes. The site uses React, so Google must render JavaScript to see the page content.
+
+After deploying, verify the production site in [Google Search Console](https://search.google.com/search-console), submit `https://clubauto.tkdlab.co.uk/sitemap.xml`, and use URL Inspection to check indexing and request a crawl. Indexing and ranking are not guaranteed and may take time. Check Search Console for crawl, rendering and indexing issues.
+
+## Update testimonials
+
+Add genuine, approved quotes, names and club names to the `testimonials` array in `src/sections/TestimonialsSection.tsx`. Until testimonials are supplied, the section shows an enquiry link instead. Obtain permission before publishing customer details.
+
 ## Replace product screenshots
 
 Place owner-approved, anonymized product screenshots in `public/screenshots/`, then update the matching `src` and descriptive `alt` text in `src/data/screenshots.ts`. Current slots are:

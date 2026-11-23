@@ -12,7 +12,7 @@ const features = [
   },
   {
     number: '02',
-    title: 'Efficient progress tracking',
+    title: 'Keep track of your members',
     description: 'Mark attendance, Send instant notification on missed classes. Revisit attendance history when you need a clearer picture of participation over time.',
     image: screenshots.attendance,
     tag: 'Attendance',
@@ -39,7 +39,7 @@ export function FeaturesSection() {
       <div className="section-heading">
         <p className="eyebrow">The day-to-day, made simpler</p>
         <h2>Customisable: Run your club, your way</h2>
-        <p><span className="brand-highlight">{brand.productName}</span> was developed side-by-side with an active martial arts club. Because it was forged on the mat, the core workflow works seamlessly out of the box.</p>
+        <p className="feature-intro"><span className="brand-highlight">{brand.productName}</span> was developed side-by-side with an active martial arts club. Because it was forged on the mat, the core workflow works seamlessly out of the box.</p>
         <p> However, we know no two schools are identical. Whether you run a traditional Taekwon-Do or Karate dojo, a modern BJJ academy, or a multi-location MMA gym, we can tailor the platform to match the exact way you operate. </p>
       </div>
       <div className="feature-list">

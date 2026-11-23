@@ -1,6 +1,7 @@
 import { ProductImage } from '../components/ProductImage'
 import { getEnquiryHref, getWhatsAppHref } from '../data/brand'
 import { screenshots } from '../data/screenshots'
+import { brand } from '../data/brand'
 
 const modules = [
   {
@@ -10,7 +11,7 @@ const modules = [
     description: 'For martial arts clubs, manage a grading programme from start to finish. Organise groups and timeslots and track results and grade history for every member.',
     image: screenshots.grading,
     bullets: ['Group members and arrange seat layouts', 'Manage invitations and payment status', 'Record results, examiner notes and promotions'],
-    subject: 'Ask about the ${brand.productName} Grading add-on',
+    subject: `Ask about the ${brand.productName} Grading add-on`,
   },
   {
     id: 'event-management',
@@ -19,7 +20,7 @@ const modules = [
     description: 'Set up club events with ticket options, capacity and a public event page. Keep attendee details together and check tickets at the door.',
     image: screenshots.events,
     bullets: ['Create and manage events including payments and refunds', 'Manage tickets and attendees', 'Check in guests with built in QR code scanner'],
-    subject: 'Ask about the ${brand.productName} Event Management add-on',
+    subject: `Ask about the ${brand.productName} Event Management add-on`,
     note: 'Paid ticket handling uses Stripe. Third-party processing fees may apply.',
   },
 ]

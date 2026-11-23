@@ -1,8 +1,8 @@
 const steps = [
   {
     number: '01',
-    title: 'Add your club details',
-    description: 'Set up your club information and the programmes you run.',
+    title: 'Setup your club',
+    description: 'Add your club information and the programmes you run.',
   },
   {
     number: '02',
@@ -12,7 +12,7 @@ const steps = [
   {
     number: '03',
     title: 'Manage sessions',
-    description: 'Use schedules, rosters and attendance registers for your regular training.',
+    description: 'Enroll members into training sessions and track their progress.'
   },
 ]
 
@@ -22,7 +22,7 @@ export function HowItWorksSection() {
       <div className="section section-inner">
         <div className="section-heading">
           <p className="eyebrow">A clear place to start</p>
-          <h2>From club details to class register.</h2>
+          <h2>Simple onboarding process</h2>
         </div>
         <ol className="steps">
           {steps.map((step) => (

@@ -52,18 +52,14 @@ export function HeroSection() {
         </div>
       )}
       <div className="hero-content">
-        <p className="eyebrow">Club management for active communities</p>
-        <h1>Martial Arts Club Management
+        <h1>Martial Arts Club Management Software
           <p><em>all in one place.</em></p>
         </h1>
-        <p className="hero-copy">
-          Keep member records, attendance and club programmes together in one clear place.
-        </p>
+        <p className="eyebrow">For independent clubs, schools and academies.</p>
         <div className="hero-actions">
           {enquiryHref && <a className="button button-primary" href={enquiryHref}>{enquiryLabel} <span aria-hidden="true">↗</span></a>}
           <a className="button button-outline" href="#pricing">See pricing <span aria-hidden="true">↓</span></a>
         </div>
-        <p className="hero-note">For independent sports clubs, martial arts schools and academies.</p>
       </div>
       <div className="hero-product" aria-label={`${brand.productName} product preview`}>
         <ProductImage {...screenshots.dashboard} className="hero-image" loading="eager" />

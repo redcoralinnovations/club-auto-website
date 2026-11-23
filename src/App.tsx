@@ -5,6 +5,7 @@ import { HeroSection } from './sections/HeroSection'
 import { HowItWorksSection } from './sections/HowItWorksSection'
 import { ModulesSection } from './sections/ModulesSection'
 import { PricingSection } from './sections/PricingSection'
+import { TestimonialsSection } from './sections/TestimonialsSection'
 import { FAQSection } from './sections/FAQSection'
 import { DemoSection } from './sections/DemoSection'
 
@@ -19,6 +20,7 @@ function App() {
         <HowItWorksSection />
         <ModulesSection />
         <PricingSection />
+        <TestimonialsSection />
         <FAQSection />
         <DemoSection />
       </main>

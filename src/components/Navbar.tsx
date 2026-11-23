@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react'
-import { getEnquiryHref, getWhatsAppHref } from '../data/brand'
+import { getEnquiryHref, getWhatsAppHref, brand } from '../data/brand'
 import { BrandLink } from './BrandLink'
 
 const navItems = [
@@ -11,7 +11,7 @@ const navItems = [
 
 export function Navbar() {
   const [open, setOpen] = useState(false)
-  const enquiryHref = getEnquiryHref('Hello, I would like to know more about ClubAuto.')
+  const enquiryHref = getEnquiryHref(`Hello, I would like to know more about ${brand.productName}.`)
   const enquiryLabel = getWhatsAppHref() ? 'Chat on WhatsApp' : 'Book a demo'
 
   useEffect(() => {

@@ -3,11 +3,19 @@ import { brand } from '../data/brand'
 const questions = [
   {
     question: `Who is ${brand.productName} for?`,
-    answer: `<span className="brand-highlight">${brand.productName}</span> is designed for martial arts schools, dojos and academies that want to manage member records, training programmes and attendance in one place.`,
+    answer: `<span className="brand-highlight">${brand.productName}</span> was originally developed for a martial arts club and can be customised for sports clubs, academies and other cultural clubs that want to manage their members, events and activities efficiently.`,
   },
   {
-    question: 'How does annual billing work?',
-    answer: 'The annual price is shown as a monthly equivalent, with the full annual amount billed once per year. Contact us for renewal, cancellation and other contract terms.',
+    question: 'How do I migrate from spreadsheets?',
+    answer: 'You can import your existing data from spreadsheets into the platform. We will guide and support you during the migration process.',
+  },
+  {
+    question: 'Will my data be GDPR compliant?',
+    answer: 'Yes. We comply with GDPR regulations to ensure your data is handled securely and responsibly.',
+  },
+  {
+    question: 'Can I change my plan or add modules later?',
+    answer: 'Yes. You can upgrade your plan or add optional modules at any time. Contact us for assistance with plan changes and add-on pricing.',
   },
   {
     question: 'Are Grading and Event Management included?',
@@ -16,6 +24,10 @@ const questions = [
   {
     question: 'Are taxes and event payment fees included?',
     answer: 'Tax treatment depends on your circumstances and is not specified here. Paid event tickets use Stripe, and third-party processing fees may apply. Contact us for exact details.',
+  },
+  {
+    question: 'How does annual billing work?',
+    answer: 'The annual price is shown as a monthly equivalent, with the full annual amount billed once per year. Contact us for renewal, cancellation and other contract terms.',
   },
 ]
 

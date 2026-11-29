@@ -1,6 +1,6 @@
 export const brand = {
   productName: 'clubauto',
-  logoSrc: '/clubauto-logo1.png',
+  logoSrc: '/clubauto-logo.png',
   companyName: 'TKDLAB',
   companyLogoSrc: '/rci-logo.png',
   bookingUrl: '',

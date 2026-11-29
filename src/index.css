@@ -96,21 +96,21 @@ summary:focus-visible {
   align-items: center;
   gap: 10px;
   flex-shrink: 0;
-  font-size: 19px;
+  font-size: 21px;
   font-weight: 750;
   letter-spacing: -0.045em;
 }
 
 .wordmark-symbol {
   display: grid;
-  width: 34px;
-  height: 34px;
+  width: 40px;
+  height: 40px;
   place-items: center;
   border-radius: 50%;
   /* background: var(--brand); */
   color: white;
   font-family: var(--serif);
-  font-size: 21px;
+  font-size: 23px;
   font-style: italic;
   font-weight: 600;
 }
